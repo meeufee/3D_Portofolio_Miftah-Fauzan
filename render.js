@@ -16,13 +16,15 @@
   var isFile = location.protocol === 'file:';
   var kartuKarya = map(karya, function (w) {
     var yt = youtubeId(w.link && w.link.video);
+    var isFoto = !yt && w.screenshot && w.screenshot[0];
+    var rasioCls = w.rasio === '9:16' || w.rasio === 'reels' ? ' rasio-reels' : (w.rasio === '3:4' ? ' rasio-3-4' : (w.rasio === '4:3' ? ' rasio-4-3' : ''));
     var thumb = yt
       ? (isFile
         ? '<a class="yt-fallback" href="' + e(w.link.video) + '" target="_blank" rel="noopener noreferrer" aria-label="Tonton ' + e(w.judul) + ' di YouTube"><img src="https://i.ytimg.com/vi/' + e(yt) + '/hqdefault.jpg" alt="' + e(w.judul) + '" loading="lazy"><span class="yt-play" aria-hidden="true">&#9654;</span></a>'
         : '<iframe src="https://www.youtube.com/embed/' + e(yt) + '" title="' + e(w.judul) + '" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>')
-      : (w.screenshot[0] ? '<img src="' + e(w.screenshot[0]) + '" alt="Tangkapan layar ' + e(w.judul) + '" loading="lazy">' : '<span class="thumb-mark" aria-hidden="true">' + e(w.jenis[0]) + '</span>');
-    return '<article class="card karya-card" data-jenis="' + e(w.jenis) + '"' + (yt && isFile ? '' : ' data-open-karya="' + e(w.id) + '" tabindex="0" role="button" aria-label="Buka detail ' + e(w.judul) + '"') + '>' +
-      '<div class="karya-thumb jenis-' + slug(w.jenis) + '">' + thumb +
+      : (isFoto ? '<img src="' + e(w.screenshot[0]) + '" alt="' + e(w.judul) + '" loading="lazy">' : '<span class="thumb-mark" aria-hidden="true">' + e(w.jenis[0]) + '</span>');
+    return '<article class="card karya-card' + (isFoto ? ' karya-card-foto' : '') + '" data-jenis="' + e(w.jenis) + '"' + (yt && isFile ? '' : ' data-open-karya="' + e(w.id) + '" tabindex="0" role="button" aria-label="Buka detail ' + e(w.judul) + '"') + '>' +
+      '<div class="karya-thumb jenis-' + slug(w.jenis) + rasioCls + '">' + thumb +
       '</div><div class="karya-body"><h3>' + e(w.judul) + '</h3>' +
       '</div></article>';
   });
