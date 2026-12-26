@@ -83,6 +83,54 @@ window.DATA = {
             "kontribusi": "3D Animation"
           }
         ]
+      },
+      {
+        "id": "karya-4",
+        "judul": "Poster 3D Rendering - MEEUUFEE Perfume",
+        "jenis": "Render 3D",
+        "rasio": "3:4",
+        "masalah_atau_tujuan": "",
+        "deskripsi": "",
+        "tools": [],
+        "hasil": "",
+        "screenshot": [
+          "images/poster-perfume.jpg"
+        ],
+        "link": {
+          "demo": "",
+          "video": "",
+          "repo": ""
+        },
+        "pembuat": [
+          {
+            "id_anggota": "anggota-1",
+            "kontribusi": "3D Modeling & Poster Design"
+          }
+        ]
+      },
+      {
+        "id": "karya-5",
+        "judul": "Poster 3D Rendering - 3D Isometric",
+        "jenis": "Render 3D",
+        "rasio": "3:4",
+        "masalah_atau_tujuan": "",
+        "deskripsi": "",
+        "tools": [],
+        "hasil": "",
+        "screenshot": [
+          "images/poster-isometric.jpg"
+        ],
+        "link": {
+          "demo": "",
+          "video": "",
+          "repo": ""
+        },
+        "pembuat": [
+          {
+            "id_anggota": "anggota-1",
+            "kontribusi": "3D Modeling & Poster Design"
+          }
+        ]
       }
     ]
   },

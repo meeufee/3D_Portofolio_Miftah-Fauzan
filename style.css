@@ -288,7 +288,9 @@ img { max-width: 100%; display: block; }
 .card:focus-visible { box-shadow: 0 0 0 3px var(--accent-soft), var(--shadow); }
 
 /* ---------- Karya ---------- */
-.karya-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1.5rem; }
+.karya-grid { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 1.5rem; }
+.karya-card { width: min(310px, 100%); }
+.karya-card-foto { width: min(360px, 100%); }
 .karya-grid .is-hidden { display: none; }
 .karya-thumb {
     position: relative;
@@ -299,6 +301,9 @@ img { max-width: 100%; display: block; }
     border-radius: var(--radius);
     overflow: hidden;
 }
+.karya-thumb.rasio-4-3 { aspect-ratio: 4 / 3; }
+.karya-thumb.rasio-3-4 { aspect-ratio: 3 / 4; }
+.karya-thumb.rasio-reels { aspect-ratio: 9 / 16; }
 .karya-thumb img, .karya-thumb iframe { width: 100%; height: 100%; object-fit: cover; border: 0; display: block; }
 .yt-fallback { position: relative; width: 100%; height: 100%; display: block; }
 .yt-play {
@@ -482,7 +487,7 @@ img { max-width: 100%; display: block; }
 .modal-block h4 { margin: 0 0 .4rem; font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
 .modal-block p { margin: 0; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .75rem; }
-.gallery img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); }
+.gallery img { width: 100%; height: auto; object-fit: contain; border-radius: 12px; border: 1px solid var(--border); }
 .video-embed { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #011025; border: 1px solid var(--border); }
 .video-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
 .modal-links { display: flex; flex-wrap: wrap; gap: .6rem; }
@@ -545,8 +550,9 @@ img { max-width: 100%; display: block; }
 /* ---------- Responsif (HP) ---------- */
 @media (max-width: 860px) {
     .kontak-box { grid-template-columns: 1fr; padding: 2rem 1.5rem; }
-    .karya-grid { grid-template-columns: 1fr; gap: .9rem; }
+    .karya-grid { flex-direction: column; align-items: center; gap: .9rem; }
     .karya-card {
+        width: min(560px, 100%);
         display: flex;
         flex-direction: row;
         align-items: flex-start;
@@ -554,10 +560,24 @@ img { max-width: 100%; display: block; }
         padding: .6rem;
     }
     .karya-thumb {
-        width: clamp(148px, 42vw, 230px);
+        width: clamp(148px, 40vw, 220px);
         flex-shrink: 0;
-        aspect-ratio: 16 / 9;
         border-radius: 10px;
+    }
+    .karya-card-foto {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+        padding: 0;
+        gap: 0;
+    }
+    .karya-card-foto .karya-thumb {
+        width: 100%;
+    }
+    .karya-card-foto .karya-body {
+        width: 100%;
+        padding: 1rem .75rem .75rem;
     }
     .karya-body {
         padding: .15rem .25rem .15rem 0;
