@@ -10,25 +10,28 @@ window.DATA = {
     "logo": "",
     "nama_organisasi": "Miftah Fauzan",
     "tanggal_berdiri": "",
-    "deskripsi_singkat": "Halo, saya Miftah Fauzan. Saya berfokus pada 3D modeling, desain 3D, dan animasi 3D, serta terbuka untuk kolaborasi proyek kreatif maupun peluang profesional di bidang visual 3D.",
+    "deskripsi_singkat": "Halo, saya Miftah Fauzan. Saya berfokus pada 3D modeling, desain 3D, dan animasi 3D menggunakan Blender, serta terbuka untuk kolaborasi proyek kreatif maupun peluang profesional di bidang visual 3D.",
     "tombol": "Lihat karya"
   },
   "karya": {
     "filter": [
       "Semua",
       "Video",
-      "Aplikasi",
-      "Website"
+      "Render 3D"
     ],
     "daftar": [
       {
         "id": "karya-1",
         "judul": "3D Animation - Toko Roti",
         "jenis": "Video",
-        "masalah_atau_tujuan": "",
-        "deskripsi": "",
-        "tools": [],
-        "hasil": "",
+        "masalah_atau_tujuan": "Membuat animasi lingkungan toko roti 3D dengan suasana hangat dan komposisi kamera yang menarik.",
+        "deskripsi": "Eksplorasi 3D modeling, penataan properti, pencahayaan, dan pergerakan kamera dalam adegan toko roti.",
+        "tools": [
+          "Blender",
+          "3D Modeling",
+          "3D Animation"
+        ],
+        "hasil": "Video animasi 3D berdurasi pendek yang menampilkan keseluruhan sudut toko roti.",
         "screenshot": [],
         "link": {
           "demo": "",
@@ -46,10 +49,14 @@ window.DATA = {
         "id": "karya-2",
         "judul": "3D Animation - House Interior",
         "jenis": "Video",
-        "masalah_atau_tujuan": "",
-        "deskripsi": "",
-        "tools": [],
-        "hasil": "",
+        "masalah_atau_tujuan": "Menampilkan visualisasi interior rumah 3D secara menyeluruh melalui animasi kamera.",
+        "deskripsi": "Pemodelan ruang dan furnitur interior rumah lengkap dengan pengaturan material serta pencahayaan ruang.",
+        "tools": [
+          "Blender",
+          "Interior Visualization",
+          "3D Animation"
+        ],
+        "hasil": "Video showcase animasi interior rumah 3D dengan transisi sudut pandang yang halus.",
         "screenshot": [],
         "link": {
           "demo": "",
@@ -67,10 +74,14 @@ window.DATA = {
         "id": "karya-3",
         "judul": "3D Animation - Perfume Product",
         "jenis": "Video",
-        "masalah_atau_tujuan": "",
-        "deskripsi": "",
-        "tools": [],
-        "hasil": "",
+        "masalah_atau_tujuan": "Membuat visualisasi animasi produk parfum yang elegan untuk kebutuhan promosi digital.",
+        "deskripsi": "Pemodelan botol parfum, pengaturan material kaca dan logam, pencahayaan studio, serta animasi rotasi kamera.",
+        "tools": [
+          "Blender",
+          "Product Visualization",
+          "3D Animation"
+        ],
+        "hasil": "Video animasi produk parfum 3D dengan fokus pada detail bentuk dan pantulan cahaya.",
         "screenshot": [],
         "link": {
           "demo": "",
@@ -89,10 +100,14 @@ window.DATA = {
         "judul": "Poster 3D Rendering - MEEUUFEE Perfume",
         "jenis": "Render 3D",
         "rasio": "3:4",
-        "masalah_atau_tujuan": "",
-        "deskripsi": "",
-        "tools": [],
-        "hasil": "",
+        "masalah_atau_tujuan": "Merancang visual poster promosi produk parfum berbasis render 3D.",
+        "deskripsi": "Kombinasi pemodelan produk 3D, penataan pencahayaan dramatis, dan tata letak poster format vertikal.",
+        "tools": [
+          "Blender",
+          "Product Visualization",
+          "Poster Design"
+        ],
+        "hasil": "Poster render 3D berasio 3:4 yang siap digunakan untuk media sosial dan materi promosi.",
         "screenshot": [
           "images/poster-perfume.jpg"
         ],
@@ -113,10 +128,14 @@ window.DATA = {
         "judul": "Poster 3D Rendering - 3D Isometric",
         "jenis": "Render 3D",
         "rasio": "3:4",
-        "masalah_atau_tujuan": "",
-        "deskripsi": "",
-        "tools": [],
-        "hasil": "",
+        "masalah_atau_tujuan": "Menyajikan adegan 3D bergaya isometrik dalam format poster yang rapi dan komunikatif.",
+        "deskripsi": "Eksplorasi komposisi ruang isometrik, detail objek mini, pencahayaan lembut, dan layout poster vertikal.",
+        "tools": [
+          "Blender",
+          "Isometric Design",
+          "Poster Design"
+        ],
+        "hasil": "Poster ilustrasi 3D isometrik berasio 3:4 dengan detail visual yang terstruktur.",
         "screenshot": [
           "images/poster-isometric.jpg"
         ],
@@ -136,10 +155,14 @@ window.DATA = {
         "id": "karya-6",
         "judul": "3D Rendering - Anime Character in Train",
         "jenis": "Render 3D",
-        "masalah_atau_tujuan": "",
-        "deskripsi": "",
-        "tools": [],
-        "hasil": "",
+        "masalah_atau_tujuan": "Membangun suasana sinematik karakter bergaya anime di dalam gerbong kereta saat senja.",
+        "deskripsi": "Penataan karakter 3D, depth of field kamera, pencahayaan golden hour dari jendela, serta atmosfer ruang kereta.",
+        "tools": [
+          "Blender",
+          "Lighting & Shading",
+          "3D Rendering"
+        ],
+        "hasil": "Render adegan karakter 16:9 (1920×1080) dengan nuansa sore yang hangat dan fokus depth of field.",
         "screenshot": [
           "images/render-character-train.jpg"
         ],
@@ -159,10 +182,14 @@ window.DATA = {
         "id": "karya-7",
         "judul": "3D Rendering - MEEUFEE Perfume",
         "jenis": "Render 3D",
-        "masalah_atau_tujuan": "",
-        "deskripsi": "",
-        "tools": [],
-        "hasil": "",
+        "masalah_atau_tujuan": "Menampilkan visual produk parfum MEEUFEE lengkap dengan kemasan dalam sudut lanskap.",
+        "deskripsi": "Pemodelan botol kaca berbentuk geometris, dudukan kawat emas, kemasan boks bermerek, serta pencahayaan bernuansa emerald.",
+        "tools": [
+          "Blender",
+          "Product Visualization",
+          "Lighting & Shading"
+        ],
+        "hasil": "Render produk 16:9 (1920×1080) yang menonjolkan kontras material kaca, logam emas, dan kemasan matte.",
         "screenshot": [
           "images/render-meeufee-perfume.jpg"
         ],
@@ -180,6 +207,24 @@ window.DATA = {
       }
     ]
   },
+  "layanan": [
+    {
+      "judul": "Visualisasi Produk 3D",
+      "deskripsi": "Render still maupun animasi produk dengan detail material kaca, logam, dan pencahayaan studio untuk kebutuhan promosi."
+    },
+    {
+      "judul": "Interior & Lingkungan 3D",
+      "deskripsi": "Pemodelan ruang interior, toko, hingga adegan isometrik dengan komposisi kamera dan suasana pencahayaan yang terarah."
+    },
+    {
+      "judul": "Animasi 3D Pendek",
+      "deskripsi": "Animasi showcase produk dan tur kamera ruangan yang dinamis untuk konten media sosial maupun presentasi."
+    },
+    {
+      "judul": "Render & Desain Poster 3D",
+      "deskripsi": "Pengembangan adegan karakter maupun objek 3D menjadi visual sinematik 16:9 atau poster vertikal siap pakai."
+    }
+  ],
   "tim": [
     {
       "id": "anggota-1",
@@ -190,7 +235,13 @@ window.DATA = {
       "skill": [
         "Blender",
         "3D Modeling",
-        "3D Animation"
+        "3D Animation",
+        "3D Rendering",
+        "Lighting & Shading",
+        "Product Visualization",
+        "Interior Visualization",
+        "Poster Design",
+        "Isometric Design"
       ],
       "magang": {
         "posisi": "3D Artist / 3D Animator",

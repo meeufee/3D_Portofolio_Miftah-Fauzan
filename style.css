@@ -226,6 +226,9 @@ img { max-width: 100%; display: block; }
 .hero-about .chip-list {
     margin-top: .85rem;
 }
+.hero-about .hero-actions {
+    margin-top: 1.15rem;
+}
 .eyebrow {
     display: inline-flex;
     align-items: center;
@@ -259,7 +262,7 @@ img { max-width: 100%; display: block; }
 .section-desc { color: var(--muted); }
 
 /* ---------- Filter ---------- */
-.filter-bar { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.75rem; }
+.filter-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-bottom: 1.75rem; }
 .filter-btn {
     padding: .5rem 1.15rem;
     border-radius: 999px;
@@ -340,8 +343,9 @@ img { max-width: 100%; display: block; }
     font-weight: 600;
     backdrop-filter: blur(4px);
 }
-.karya-body { padding: 1.25rem 1.25rem 1.1rem; display: flex; flex-direction: column; gap: .65rem; }
+.karya-body { padding: 1.25rem 1.25rem 1.1rem; display: flex; flex-direction: column; gap: .35rem; }
 .karya-body h3 { font-size: 1.12rem; margin: 0; }
+.karya-meta { color: var(--muted); font-size: .82rem; font-weight: 500; margin: 0; }
 .karya-desc {
     color: var(--muted);
     font-size: .92rem;
@@ -405,6 +409,12 @@ img { max-width: 100%; display: block; }
 .tim-card h3 { font-size: 1.05rem; margin: 0; }
 .tim-role { color: var(--accent); font-size: .88rem; font-weight: 600; margin: 0 0 .35rem; }
 .tim-card .detail-link { margin-top: .85rem; }
+
+/* ---------- Layanan ---------- */
+.layanan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; }
+.layanan-card { padding: 1.5rem; border: 1px solid var(--border); }
+.layanan-card h3 { font-size: 1.05rem; margin: 0 0 .5rem; }
+.layanan-card p { color: var(--muted); font-size: .92rem; margin: 0; line-height: 1.6; }
 
 /* ---------- Kontak ---------- */
 .kontak-box {
