@@ -131,6 +131,52 @@ window.DATA = {
             "kontribusi": "3D Modeling & Poster Design"
           }
         ]
+      },
+      {
+        "id": "karya-6",
+        "judul": "3D Rendering - Anime Character in Train",
+        "jenis": "Render 3D",
+        "masalah_atau_tujuan": "",
+        "deskripsi": "",
+        "tools": [],
+        "hasil": "",
+        "screenshot": [
+          "images/render-character-train.jpg"
+        ],
+        "link": {
+          "demo": "",
+          "video": "",
+          "repo": ""
+        },
+        "pembuat": [
+          {
+            "id_anggota": "anggota-1",
+            "kontribusi": "3D Rendering & Lighting"
+          }
+        ]
+      },
+      {
+        "id": "karya-7",
+        "judul": "3D Rendering - MEEUFEE Perfume",
+        "jenis": "Render 3D",
+        "masalah_atau_tujuan": "",
+        "deskripsi": "",
+        "tools": [],
+        "hasil": "",
+        "screenshot": [
+          "images/render-meeufee-perfume.jpg"
+        ],
+        "link": {
+          "demo": "",
+          "video": "",
+          "repo": ""
+        },
+        "pembuat": [
+          {
+            "id_anggota": "anggota-1",
+            "kontribusi": "3D Modeling & Rendering"
+          }
+        ]
       }
     ]
   },
