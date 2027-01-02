@@ -204,6 +204,33 @@ window.DATA = {
             "kontribusi": "3D Modeling & Rendering"
           }
         ]
+      },
+      {
+        "id": "karya-8",
+        "judul": "3D Rendering - Cable-Stayed Bridge",
+        "jenis": "Render 3D",
+        "masalah_atau_tujuan": "Memvisualisasikan struktur jembatan kabel pancang di atas laut dengan suasana langit senja.",
+        "deskripsi": "Pemodelan pilon dan susunan kabel penopang jembatan lengkap dengan struktur dek bawah, permukaan laut, serta pencahayaan senja yang lembut.",
+        "tools": [
+          "Blender",
+          "3D Modeling",
+          "Lighting & Shading"
+        ],
+        "hasil": "Render arsitektur 16:9 (1920×1080) yang menonjolkan simetri struktur jembatan dengan latar langit pastel saat matahari terbenam.",
+        "screenshot": [
+          "images/render-cable-bridge.jpg"
+        ],
+        "link": {
+          "demo": "",
+          "video": "",
+          "repo": ""
+        },
+        "pembuat": [
+          {
+            "id_anggota": "anggota-1",
+            "kontribusi": "3D Modeling & Rendering"
+          }
+        ]
       }
     ]
   },
